@@ -1,0 +1,27 @@
+import type { VimBinding } from '../types';
+
+export const commandBindings: VimBinding[] = [
+  { key: ':w', mode: 'command', description: 'Save file', category: 'other' },
+  { key: ':q', mode: 'command', description: 'Quit', category: 'other' },
+  { key: ':wq', mode: 'command', description: 'Save and quit', category: 'other' },
+  { key: ':q!', mode: 'command', description: 'Quit without saving', category: 'other' },
+  { key: ':wqa', mode: 'command', description: 'Save all and quit', category: 'other' },
+  { key: ':x', mode: 'command', description: 'Save and quit (only writes if changed)', category: 'other' },
+  { key: ':e', mode: 'command', description: 'Edit/open file', category: 'other' },
+  { key: ':sp', mode: 'command', description: 'Split window horizontally', category: 'other' },
+  { key: ':vsp', mode: 'command', description: 'Split window vertically', category: 'other' },
+  { key: ':tabnew', mode: 'command', description: 'Open new tab', category: 'other' },
+  { key: ':tabn', mode: 'command', description: 'Go to next tab', category: 'other' },
+  { key: ':tabp', mode: 'command', description: 'Go to previous tab', category: 'other' },
+  { key: ':%s/old/new/g', mode: 'command', description: 'Replace all occurrences in file', category: 'search' },
+  { key: ':s/old/new/g', mode: 'command', description: 'Replace all occurrences in current line', category: 'search' },
+  { key: ':noh', mode: 'command', description: 'Clear search highlighting', category: 'search' },
+  { key: ':set nu', mode: 'command', description: 'Show line numbers', category: 'other' },
+  { key: ':set rnu', mode: 'command', description: 'Show relative line numbers', category: 'other' },
+  { key: ':syntax on', mode: 'command', description: 'Enable syntax highlighting', category: 'other' },
+  { key: ':syntax off', mode: 'command', description: 'Disable syntax highlighting', category: 'other' },
+  { key: ':colorscheme', mode: 'command', description: 'Change color scheme', category: 'other' },
+  { key: 'escape', mode: 'command', description: 'Exit command mode', category: 'mode-switch' },
+  { key: 'enter', mode: 'command', description: 'Execute command', category: 'other' },
+  { key: 'tab', mode: 'command', description: 'Command completion', category: 'other' },
+];

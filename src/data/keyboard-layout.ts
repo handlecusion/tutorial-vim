@@ -1,0 +1,78 @@
+import type { KeyDisplayInfo } from './types';
+
+export const KEYBOARD_LAYOUT: KeyDisplayInfo[][] = [
+  // Row 0: Number row
+  [
+    { label: '`', code: 'Backquote', row: 0 },
+    { label: '1', code: 'Digit1', row: 0 },
+    { label: '2', code: 'Digit2', row: 0 },
+    { label: '3', code: 'Digit3', row: 0 },
+    { label: '4', code: 'Digit4', row: 0 },
+    { label: '5', code: 'Digit5', row: 0 },
+    { label: '6', code: 'Digit6', row: 0 },
+    { label: '7', code: 'Digit7', row: 0 },
+    { label: '8', code: 'Digit8', row: 0 },
+    { label: '9', code: 'Digit9', row: 0 },
+    { label: '0', code: 'Digit0', row: 0 },
+    { label: '-', code: 'Minus', row: 0 },
+    { label: '=', code: 'Equal', row: 0 },
+    { label: '\u232b', code: 'Backspace', row: 0, width: 2 },
+  ],
+  // Row 1: QWERTY
+  [
+    { label: 'Tab', code: 'Tab', row: 1, width: 1.5 },
+    { label: 'Q', code: 'KeyQ', row: 1 },
+    { label: 'W', code: 'KeyW', row: 1 },
+    { label: 'E', code: 'KeyE', row: 1 },
+    { label: 'R', code: 'KeyR', row: 1 },
+    { label: 'T', code: 'KeyT', row: 1 },
+    { label: 'Y', code: 'KeyY', row: 1 },
+    { label: 'U', code: 'KeyU', row: 1 },
+    { label: 'I', code: 'KeyI', row: 1 },
+    { label: 'O', code: 'KeyO', row: 1 },
+    { label: 'P', code: 'KeyP', row: 1 },
+    { label: '[', code: 'BracketLeft', row: 1 },
+    { label: ']', code: 'BracketRight', row: 1 },
+    { label: '\\', code: 'Backslash', row: 1, width: 1.5 },
+  ],
+  // Row 2: ASDF (home row)
+  [
+    { label: 'Caps', code: 'CapsLock', row: 2, width: 1.75 },
+    { label: 'A', code: 'KeyA', row: 2 },
+    { label: 'S', code: 'KeyS', row: 2 },
+    { label: 'D', code: 'KeyD', row: 2 },
+    { label: 'F', code: 'KeyF', row: 2 },
+    { label: 'G', code: 'KeyG', row: 2 },
+    { label: 'H', code: 'KeyH', row: 2 },
+    { label: 'J', code: 'KeyJ', row: 2 },
+    { label: 'K', code: 'KeyK', row: 2 },
+    { label: 'L', code: 'KeyL', row: 2 },
+    { label: ';', code: 'Semicolon', row: 2 },
+    { label: "'", code: 'Quote', row: 2 },
+    { label: 'Enter', code: 'Enter', row: 2, width: 2.25 },
+  ],
+  // Row 3: ZXCV
+  [
+    { label: 'Shift', code: 'ShiftLeft', row: 3, width: 2.25 },
+    { label: 'Z', code: 'KeyZ', row: 3 },
+    { label: 'X', code: 'KeyX', row: 3 },
+    { label: 'C', code: 'KeyC', row: 3 },
+    { label: 'V', code: 'KeyV', row: 3 },
+    { label: 'B', code: 'KeyB', row: 3 },
+    { label: 'N', code: 'KeyN', row: 3 },
+    { label: 'M', code: 'KeyM', row: 3 },
+    { label: ',', code: 'Comma', row: 3 },
+    { label: '.', code: 'Period', row: 3 },
+    { label: '/', code: 'Slash', row: 3 },
+    { label: 'Shift', code: 'ShiftRight', row: 3, width: 2.75 },
+  ],
+  // Row 4: Space bar row
+  [
+    { label: 'Ctrl', code: 'ControlLeft', row: 4, width: 1.25 },
+    { label: 'Alt', code: 'AltLeft', row: 4, width: 1.25 },
+    { label: 'Space', code: 'Space', row: 4, width: 6.25 },
+    { label: 'Alt', code: 'AltRight', row: 4, width: 1.25 },
+    { label: 'Ctrl', code: 'ControlRight', row: 4, width: 1.25 },
+    { label: 'Esc', code: 'Escape', row: 4, width: 1.5 },
+  ],
+];
